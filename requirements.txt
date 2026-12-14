@@ -1,0 +1,9 @@
+beautifulsoup4
+joblib
+matplotlib
+nltk
+numpy
+pandas
+pytest
+scikit-learn
+seaborn
